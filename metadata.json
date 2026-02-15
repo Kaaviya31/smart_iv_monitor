@@ -1,0 +1,8 @@
+
+{
+  "name": "Smart IV Monitor",
+  "description": "A professional medical dashboard for real-time monitoring of multiple IV fluid devices. Features live level tracking, status alerts, and detailed device diagnostics for nursing staff.",
+  "requestFramePermissions": [
+    "notifications"
+  ]
+}
